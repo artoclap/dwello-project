@@ -1,15 +1,26 @@
+import Navbar from './components/Navbar.jsx'
+import Hero from './components/Hero.jsx'
+import Stats from './components/Stats.jsx'
+import WhyChooseUs from './components/WhyChooseUs.jsx'
+import Residences from './components/Residences.jsx'
+import Testimonials from './components/Testimonials.jsx'
+import Contact from './components/Contact.jsx'
+import Footer from './components/Footer.jsx'
 
-import './App.css'
-
-function App() {
+export default function App() {
   return (
-    <main>
-      <h1>Dwello</h1>
-      <p>Find Your Dream Home</p>
-
-<p>Edited from my phone😎📱</p>
-    </main>
+    <div className="min-h-screen bg-white font-sans text-dark">
+      <Navbar />
+      <main>
+        <Hero />
+        <Stats />
+        <WhyChooseUs />
+        <Residences />
+        <Testimonials />
+        <Contact />
+      </main>
+      <Footer />
+    </div>
   )
 }
 
-export default App
